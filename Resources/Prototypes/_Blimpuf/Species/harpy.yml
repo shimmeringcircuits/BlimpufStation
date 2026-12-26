@@ -1,0 +1,175 @@
+- type: species
+  id: Harpy
+  name: species-name-harpy
+  roundStart: true
+  markingLimits: MobHarpyMarkingLimits
+  sprites: MobHarpySprites
+  prototype: MobHarpy
+  defaultSkinTone: "#ffffff"
+  dollPrototype: AppearanceHarpy
+  skinColoration: Hues
+  maleFirstNames: NamesHarpyFirst
+  femaleFirstNames: NamesHarpyFirst
+  lastNames: NamesHarpyLast
+  customName: true
+  sexes:
+  - Male
+  - Female
+  - Unsexed
+
+# Blimpuf Start
+- type: speciesBaseSprites
+  id: MobHarpySprites
+  sprites:
+    Head: MobHarpyHead
+    Eyes: MobHarpyEyes
+    Snout: MobHumanoidAnyMarking
+    UndergarmentTop: MobHumanoidAnyMarking
+    UndergarmentBottom: MobHumanoidAnyMarking
+    Chest: MobHarpyTorso
+    Tail: MobHumanoidAnyMarking
+    LArm: MobHumanoidAnyMarking
+    RArm: MobHumanoidAnyMarking
+    LHand: MobHumanoidAnyMarking
+    RHand: MobHumanoidAnyMarking
+    LLeg: MobHarpyLLeg
+    RLeg: MobHarpyRLeg
+    LFoot: MobHarpyLFoot
+    RFoot: MobHarpyRFoot
+
+- type: markingPoints
+  id: MobHarpyMarkingLimits
+  onlyWhitelisted: true
+  points:
+    Head:
+      points: 6
+      required: false
+    UndergarmentTop:
+      points: 1
+      required: false
+    UndergarmentBottom:
+      points: 1
+      required: false
+    Chest:
+      points: 6
+      required: false
+    Snout:
+      points: 1
+      required: false
+      defaultMarkings: [ HarpySnout ]
+    Tail:
+      points: 1
+      required: false
+      defaultMarkings: [ HarpyTail ]
+    LArm:
+      points: 1
+      required: true
+      defaultMarkings: [ HarpyLArm ]
+    RArm:
+      points: 1
+      required: true
+      defaultMarkings: [ HarpyRArm ]
+    LHand:
+      points: 1
+      required: true
+      defaultMarkings: [ HarpyLHand ]
+    RHand:
+      points: 1
+      required: true
+      defaultMarkings: [ HarpyRhand ]
+
+- type: humanoidBaseSprite
+  id: MobHarpyHead
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: head_m
+
+- type: humanoidBaseSprite
+  id: MobOviniaHeadMale
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: head_m
+
+- type: humanoidBaseSprite
+  id: MobOviniaHeadFemale
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: head_f
+
+- type: humanoidBaseSprite
+  id: MobOviniaEyes
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: eyes
+
+#- type: humanoidBaseSprite
+#  id: MobOviniaSnout
+#  baseSprite:
+#    sprite: _Blimpuf/Customization/Harpy/snout.rsi
+#    state: default_beak_primary
+
+- type: humanoidBaseSprite
+  id: MobOviniaTorso
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: torso_m
+
+- type: humanoidBaseSprite
+  id: MobOviniaTorsoMale
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: torso_m
+
+- type: humanoidBaseSprite
+  id: MobOviniaTorsoFemale
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: torso_f
+
+- type: humanoidBaseSprite
+  id: MobOviniaLLeg
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: l_leg
+
+#- type: humanoidBaseSprite
+#  id: MobOviniaLArm
+#  baseSprite:
+#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+#    state: l_arm
+#
+#- type: humanoidBaseSprite
+#  id: MobOviniaLHand
+#  baseSprite:
+#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+#    state: l_hand
+
+- type: humanoidBaseSprite
+  id: MobOviniaLFoot
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: l_foot
+
+- type: humanoidBaseSprite
+  id: MobOviniaRLeg
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: r_leg
+
+#- type: humanoidBaseSprite
+#  id: MobOviniaRArm
+#  baseSprite:
+#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+#    state: r_arm
+#
+#- type: humanoidBaseSprite
+#  id: MobOviniaRHand
+#  baseSprite:
+#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+#    state: r_hand
+
+- type: humanoidBaseSprite
+  id: MobOviniaRFoot
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    state: r_foot
