@@ -1,0 +1,29 @@
+- type: entity
+  save: false
+  name: Urist McCrest
+  parent: [BaseMobSpeciesOrganic, BaseSpeciesPickupableLarge, BaseInventoryHarpy]
+  id: BaseMobHarpy
+  abstract: true
+  components:
+  - type: Absorbable
+  - type: Icon
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: full
+  - type: Butcherable
+    butcheringType: Spike
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  - type: Body
+    prototype: Harpy
+  - type: HumanoidAppearance
+    species: Harpy
+  - type: Flammable
+  - type: Hunger
+  - type: Thirst
+
+- type: entity
+  save: false
+  name: Urist McCrest
+  parent: BaseMobHarpy
+  id: MobHarpy

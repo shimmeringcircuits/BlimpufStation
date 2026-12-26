@@ -8,9 +8,9 @@
   defaultSkinTone: "#ffffff"
   dollPrototype: AppearanceHarpy
   skinColoration: Hues
-  maleFirstNames: NamesHarpyFirst
-  femaleFirstNames: NamesHarpyFirst
-  lastNames: NamesHarpyLast
+  maleFirstNames: NamesOviniaFirst
+  femaleFirstNames: NamesOviniaFirst
+  lastNames: NamesOviniaLast
   customName: true
   sexes:
   - Male
@@ -27,11 +27,11 @@
     UndergarmentTop: MobHumanoidAnyMarking
     UndergarmentBottom: MobHumanoidAnyMarking
     Chest: MobHarpyTorso
-    Tail: MobHumanoidAnyMarking
-    LArm: MobHumanoidAnyMarking
-    RArm: MobHumanoidAnyMarking
-    LHand: MobHumanoidAnyMarking
-    RHand: MobHumanoidAnyMarking
+    Tail: MobHarpyTail
+    LArm: MobHarpyLArm
+    RArm: MobHarpyRArm
+    LHand: MobHarpyLHand
+    RHand: MobHarpyRHand
     LLeg: MobHarpyLLeg
     RLeg: MobHarpyRLeg
     LFoot: MobHarpyLFoot
@@ -56,120 +56,114 @@
     Snout:
       points: 1
       required: false
-      defaultMarkings: [ HarpySnout ]
+      defaultMarkings: [ HarpyBeak ]
     Tail:
       points: 1
       required: false
       defaultMarkings: [ HarpyTail ]
-    LArm:
-      points: 1
+    Arms:
+      points: 4
       required: true
-      defaultMarkings: [ HarpyLArm ]
-    RArm:
-      points: 1
-      required: true
-      defaultMarkings: [ HarpyRArm ]
-    LHand:
-      points: 1
-      required: true
-      defaultMarkings: [ HarpyLHand ]
-    RHand:
-      points: 1
-      required: true
-      defaultMarkings: [ HarpyRhand ]
+      defaultMarkings: [ HarpyLArm, HarpyRArm, HarpyLHand, HarpyRHand ]
 
 - type: humanoidBaseSprite
   id: MobHarpyHead
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: head_m
 
 - type: humanoidBaseSprite
-  id: MobOviniaHeadMale
+  id: MobHarpyHeadMale
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: head_m
 
 - type: humanoidBaseSprite
-  id: MobOviniaHeadFemale
+  id: MobHarpyHeadFemale
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: head_f
 
 - type: humanoidBaseSprite
-  id: MobOviniaEyes
+  id: MobHarpyEyes
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: eyes
 
-#- type: humanoidBaseSprite
-#  id: MobOviniaSnout
-#  baseSprite:
-#    sprite: _Blimpuf/Customization/Harpy/snout.rsi
-#    state: default_beak_primary
+- type: humanoidBaseSprite
+  id: MobHarpySnout
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty
 
 - type: humanoidBaseSprite
-  id: MobOviniaTorso
+  id: MobHarpyTorso
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: torso_m
 
 - type: humanoidBaseSprite
-  id: MobOviniaTorsoMale
+  id: MobHarpyTorsoMale
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: torso_m
 
 - type: humanoidBaseSprite
-  id: MobOviniaTorsoFemale
+  id: MobHarpyTorsoFemale
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: torso_f
 
 - type: humanoidBaseSprite
-  id: MobOviniaLLeg
+  id: MobHarpyLLeg
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: l_leg
 
-#- type: humanoidBaseSprite
-#  id: MobOviniaLArm
-#  baseSprite:
-#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
-#    state: l_arm
-#
-#- type: humanoidBaseSprite
-#  id: MobOviniaLHand
-#  baseSprite:
-#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
-#    state: l_hand
+- type: humanoidBaseSprite
+  id: MobHarpyLArm
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty
 
 - type: humanoidBaseSprite
-  id: MobOviniaLFoot
+  id: MobHarpyLHand
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty
+
+- type: humanoidBaseSprite
+  id: MobHarpyLFoot
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: l_foot
 
 - type: humanoidBaseSprite
-  id: MobOviniaRLeg
+  id: MobHarpyRLeg
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: r_leg
 
-#- type: humanoidBaseSprite
-#  id: MobOviniaRArm
-#  baseSprite:
-#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
-#    state: r_arm
-#
-#- type: humanoidBaseSprite
-#  id: MobOviniaRHand
-#  baseSprite:
-#    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
-#    state: r_hand
+- type: humanoidBaseSprite
+  id: MobHarpyRArm
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty
 
 - type: humanoidBaseSprite
-  id: MobOviniaRFoot
+  id: MobHarpyRHand
   baseSprite:
-    sprite: _Blimpuf/Mobs/Species/Ovinia/parts.rsi
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty
+
+- type: humanoidBaseSprite
+  id: MobHarpyRFoot
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
     state: r_foot
+
+- type: humanoidBaseSprite
+  id: MobHarpyTail
+  baseSprite:
+    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
+    state: empty

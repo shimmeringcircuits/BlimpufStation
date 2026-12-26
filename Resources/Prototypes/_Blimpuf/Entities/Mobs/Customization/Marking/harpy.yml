@@ -1,0 +1,60 @@
+# Snout
+- type: marking
+  id: HarpyBeak
+  bodyPart: Snout
+  markingCategory: Snout
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/snout.rsi
+    state: default_beak_primary
+
+# Tail
+- type: marking
+  id: HarpyTail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/tail.rsi
+    state: default_tail_primary
+
+# Left Arm
+- type: marking
+  id: HarpyLArm
+  bodyPart: LArm
+  markingCategory: Arms
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/arms.rsi
+    state: default_l_arm_primary
+
+
+# Right Arm
+- type: marking
+  id: HarpyRArm
+  bodyPart: RArm
+  markingCategory: Arms
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/arms.rsi
+    state: default_r_arm_primary
+
+# Left Hand
+- type: marking
+  id: HarpyLHand
+  bodyPart: LHand
+  markingCategory: Arms
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/arms.rsi
+    state: default_l_arm_secondary
+
+# Right Hand
+- type: marking
+  id: HarpyRHand
+  bodyPart: RHand
+  markingCategory: Arms
+  speciesRestriction: [ Harpy ]
+  sprites:
+  - sprite: _Blimpuf/Mobs/Customization/Harpy/arms.rsi
+    state: default_r_arm_secondary

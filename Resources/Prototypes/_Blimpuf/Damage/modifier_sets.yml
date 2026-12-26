@@ -1,0 +1,7 @@
+- type: damageModifierSet
+  id: Harpy
+  coefficients:
+    Blunt: 1.5
+    Piercing: 1.15
+    Cold: 0.7
+

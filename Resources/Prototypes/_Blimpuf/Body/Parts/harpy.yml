@@ -51,7 +51,7 @@
 #  components:
 #  - type: Sprite
 #    sprite: _Blimpuf/Mobs/Species/Harpy/parts.rsi
-#    state: "l_arm"
+#    state: "default_l_arm_primary"
 #
 #- type: entity
 #  id: RightArmHarpy

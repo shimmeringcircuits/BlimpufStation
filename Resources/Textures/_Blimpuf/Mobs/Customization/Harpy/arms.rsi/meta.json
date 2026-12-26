@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "default_r_arm_primary",
+      "directions": 4
+    },
+    {
+      "name": "default_l_arm_primary",
+      "directions": 4
+    },
+    {
+      "name": "default_r_arm_secondary",
+      "directions": 4
+    },
+    {
+      "name": "default_l_arm_secondary",
+      "directions": 4
+    }
+  ]
+}

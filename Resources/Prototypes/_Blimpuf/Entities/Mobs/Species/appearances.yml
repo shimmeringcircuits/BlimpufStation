@@ -5,3 +5,11 @@
   components:
   - type: HumanoidAppearance
     species: Ovinia
+
+- type: entity
+  parent: [BaseSpeciesDummy, BaseInventoryHarpy]
+  id: AppearanceHarpy
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: HumanoidAppearance
+    species: Harpy
